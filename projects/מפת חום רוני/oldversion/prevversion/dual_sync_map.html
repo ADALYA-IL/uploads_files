@@ -1,0 +1,3508 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+    <div style="position: fixed; top: 20px; left: 15%; width: 20%; height: 40px; 
+                background-color: white; border:2px solid red; z-index:9999; font-size:20px;
+                text-align:center; line-height:40px; font-weight:bold; border-radius:10px;">
+        📅 אירועים 2025
+    </div>
+    <div style="position: fixed; top: 20px; right: 15%; width: 20%; height: 40px; 
+                background-color: white; border:2px solid blue; z-index:9999; font-size:20px;
+                text-align:center; line-height:40px; font-weight:bold; border-radius:10px;">
+        🧪 פיילוט
+    </div>
+    <style>
+        .leaflet-tooltip { font-size: 14px !important; direction: rtl; text-align: right; }
+    </style>
+    
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7eab1774bc35a71fb50117feb306b7d9 {
+                    position: absolute;
+                    width: 50.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_965121a0be5eb367b7fd7ab6c4dcf355 {
+                    position: absolute;
+                    width: 50.0%;
+                    height: 100.0%;
+                    left: 50.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/jieter/Leaflet.Sync/L.Map.Sync.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_7eab1774bc35a71fb50117feb306b7d9" ></div>
+        
+    
+            <div class="folium-map" id="map_965121a0be5eb367b7fd7ab6c4dcf355" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7eab1774bc35a71fb50117feb306b7d9 = L.map(
+                "map_7eab1774bc35a71fb50117feb306b7d9",
+                {
+                    center: [31.778794781463414, 35.20607926],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_fb7e7aae2779eabceb714c0d5afdaa49 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_fb7e7aae2779eabceb714c0d5afdaa49.addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            var heat_map_3d0369807ef7d1099342b6214786bbb3 = L.heatLayer(
+                [[31.7515394, 35.2160228], [31.7641422, 35.1866879], [31.7924107, 35.2086227], [31.779431, 35.197889], [31.7521264, 35.2218138], [31.7257259, 35.2212813], [31.7257259, 35.2212813], [31.7257259, 35.2212813], [31.7257259, 35.2212813], [31.7641422, 35.1866879], [31.7641422, 35.1866879], [31.7641422, 35.1866879], [31.7641422, 35.1866879], [31.7641422, 35.1866879], [31.8039322, 35.2310504], [31.8200215, 35.193684], [31.809649, 35.204075], [31.7865914, 35.2090542], [31.821313, 35.194554], [31.7788472, 35.2257856], [31.787547, 35.202639], [31.8186656, 35.1941991], [31.787547, 35.202639], [31.8186656, 35.1941991], [31.7257259, 35.2212813], [31.8200215, 35.193684], [31.8200215, 35.193684], [31.744876, 35.216222], [31.744876, 35.216222], [31.7305056, 35.1894652], [31.7311395, 35.1867748], [31.7487681, 35.1696292], [31.7487681, 35.1696292], [31.7944542, 35.223621], [31.7726954, 35.2209352], [31.7633004, 35.21802], [31.8184059, 35.196382], [31.7257259, 35.2212813], [31.744876, 35.216222], [31.8184059, 35.196382], [31.7311395, 35.1867748], [31.8214389, 35.1949062], [31.7311395, 35.1867748], [31.7514658, 35.1829753], [31.7257259, 35.2212813], [31.7257259, 35.2212813], [31.752106, 35.190058], [31.752106, 35.190058], [31.752106, 35.190058], [31.752106, 35.190058], [31.8235678, 35.189092], [31.7257259, 35.2212813], [31.796209, 35.2192624], [31.7257259, 35.2212813], [31.7257259, 35.2212813], [31.7257259, 35.2212813], [31.796209, 35.2192624], [31.8184059, 35.196382], [31.7641422, 35.1866879], [31.7418472, 35.1965817], [31.7587, 35.215145], [31.7818002, 35.2167083], [31.7911185, 35.1931023], [31.7911185, 35.1931023], [31.7257259, 35.2212813], [31.796209, 35.2192624], [31.7257259, 35.2212813], [31.7514658, 35.1829753], [31.739643, 35.181099], [31.7944542, 35.223621], [31.7760585, 35.2272904], [31.820307, 35.187729], [31.7641422, 35.1866879], [31.7641422, 35.1866879], [31.7641422, 35.1866879], [31.774145, 35.233428], [31.7571598, 35.1821928], [31.7257259, 35.2212813], [31.796209, 35.2192624], [31.744876, 35.216222], [31.809649, 35.204075], [31.796209, 35.2192624], [31.7257259, 35.2212813], [31.7257259, 35.2212813], [31.7944542, 35.223621], [31.796209, 35.2192624], [31.7257259, 35.2212813], [31.7257259, 35.2212813], [31.7944542, 35.223621], [31.800179, 35.2246813], [31.7879211, 35.2104309], [31.744876, 35.216222], [31.7590053, 35.2135654], [31.719327, 35.220711], [31.788654, 35.203665], [31.7496635, 35.2337721], [31.7496635, 35.2337721], [31.7990027, 35.2239948], [31.719327, 35.220711], [31.719327, 35.220711], [31.719327, 35.220711], [31.786532, 35.208984], [31.7726033, 35.2070325], [31.719327, 35.220711], [31.7935801, 35.2216448], [31.719327, 35.220711], [31.7935801, 35.2216448], [31.7948352, 35.220666], [31.787547, 35.202639], [31.842212, 35.24206], [31.7514658, 35.1829753], [31.7514658, 35.1829753], [31.7641422, 35.1866879], [31.8184059, 35.196382], [31.809649, 35.204075], [31.7311395, 35.1867748], [31.7723443, 35.2407798], [31.7859056, 35.2258183], [31.7948352, 35.220666], [31.8210097, 35.1943714], [31.7911185, 35.1931023], [31.7911185, 35.1931023], [31.800142, 35.212823], [31.7868769, 35.2095468], [31.7911185, 35.1931023], [31.7908378, 35.1981538], [31.7908378, 35.1981538]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 15,
+  "blur": 15,
+}
+            );
+        
+    
+            heat_map_3d0369807ef7d1099342b6214786bbb3.addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            var circle_marker_0cb4d3d32772b226ad49889963eabefd = L.circleMarker(
+                [31.7515394, 35.2160228],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_0cb4d3d32772b226ad49889963eabefd.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>תלפיות, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_86a8716543b8e85fe0d241af69bb3d6b = L.circleMarker(
+                [31.7641422, 35.1866879],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_86a8716543b8e85fe0d241af69bb3d6b.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>בית וגן, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cc6ce3c8e89fd5a401db3142b9ecc34e = L.circleMarker(
+                [31.7924107, 35.2086227],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_cc6ce3c8e89fd5a401db3142b9ecc34e.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>ירמיהו, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b8c7ae0838e44b9a6b548c9314e9f07a = L.circleMarker(
+                [31.779431, 35.197889],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_b8c7ae0838e44b9a6b548c9314e9f07a.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>דרך בלפור, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_60eaf8a8e04f11953c6d8ef386798e46 = L.circleMarker(
+                [31.7521264, 35.2218138],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_60eaf8a8e04f11953c6d8ef386798e46.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>אפרתה, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_180da3168a181cb3253a1d4798ab2958 = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_180da3168a181cb3253a1d4798ab2958.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_040022ee211a56121cee7587edb4a091 = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_040022ee211a56121cee7587edb4a091.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_495b47d823735ec0f2eae0d3f1ffe83e = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_495b47d823735ec0f2eae0d3f1ffe83e.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1b7020bf3a0f5f3c5a185df2a5ef3573 = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_1b7020bf3a0f5f3c5a185df2a5ef3573.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4e6740cd01b3d02dd2b73fd2b46d30e4 = L.circleMarker(
+                [31.7641422, 35.1866879],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_4e6740cd01b3d02dd2b73fd2b46d30e4.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Bayit VeGan, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_84b0fce9d36f5edcc3ed91851ae5b45d = L.circleMarker(
+                [31.7641422, 35.1866879],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_84b0fce9d36f5edcc3ed91851ae5b45d.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Bayit VeGan, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b9b9c5ff43a01e5c9b4eb74e752ea579 = L.circleMarker(
+                [31.7641422, 35.1866879],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_b9b9c5ff43a01e5c9b4eb74e752ea579.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Bayit VeGan, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a9ccbb179fcfbd9a0e82449368840d01 = L.circleMarker(
+                [31.7641422, 35.1866879],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_a9ccbb179fcfbd9a0e82449368840d01.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Bayit VeGan, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b0edf60874165a2ad445b78d1a2812a1 = L.circleMarker(
+                [31.7641422, 35.1866879],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_b0edf60874165a2ad445b78d1a2812a1.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Bayit VeGan, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_af7caed9ecafc49e950957f810d3f221 = L.circleMarker(
+                [31.8039322, 35.2310504],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_af7caed9ecafc49e950957f810d3f221.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Givat HaMivtar, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e436271edfb928abbe9d329ea7d83ab8 = L.circleMarker(
+                [31.8200215, 35.193684],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_e436271edfb928abbe9d329ea7d83ab8.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Ramot Polin, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d0e6b314262bc743f58de1032b3ad4cd = L.circleMarker(
+                [31.809649, 35.204075],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_d0e6b314262bc743f58de1032b3ad4cd.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Ramot Junction/Golda, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d93a589d2fb5cbfb6c2142bfea4d03e6 = L.circleMarker(
+                [31.7865914, 35.2090542],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_d93a589d2fb5cbfb6c2142bfea4d03e6.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Sha'arei Tsedek St, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2714faab18f737e3e9cdf3f13654b2da = L.circleMarker(
+                [31.821313, 35.194554],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_2714faab18f737e3e9cdf3f13654b2da.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Mirsky/Mintz, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ab705e37913b3a0a6a784432d06c0038 = L.circleMarker(
+                [31.7788472, 35.2257856],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_ab705e37913b3a0a6a784432d06c0038.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a4973fa3ef9afba07a86553cdf705c7a = L.circleMarker(
+                [31.787547, 35.202639],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_a4973fa3ef9afba07a86553cdf705c7a.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>שדרות שז"ר, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e344d57f160ba85982efaf321000fbed = L.circleMarker(
+                [31.8186656, 35.1941991],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_e344d57f160ba85982efaf321000fbed.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>שדרות גולדה מאיר, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eb6b6046b56f4221f395484d1c408448 = L.circleMarker(
+                [31.787547, 35.202639],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_eb6b6046b56f4221f395484d1c408448.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>שדרות שז"ר, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_29eef6c4d63c7d6eed1e00a40f478ac2 = L.circleMarker(
+                [31.8186656, 35.1941991],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_29eef6c4d63c7d6eed1e00a40f478ac2.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>שדרות גולדה מאיר, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4446724bbd556867cecc09d5a89f949d = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_4446724bbd556867cecc09d5a89f949d.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1eafeaef526b32676e9edb6f38c0a51b = L.circleMarker(
+                [31.8200215, 35.193684],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_1eafeaef526b32676e9edb6f38c0a51b.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Ramot Polin, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_830061bd7516df83c2cb22a206f97286 = L.circleMarker(
+                [31.8200215, 35.193684],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_830061bd7516df83c2cb22a206f97286.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Ramot Polin, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f145272c951697986a47260ea891a673 = L.circleMarker(
+                [31.744876, 35.216222],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_f145272c951697986a47260ea891a673.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Hebron Rd, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_675b8d08686846cfa14ebd4186dbdad4 = L.circleMarker(
+                [31.744876, 35.216222],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_675b8d08686846cfa14ebd4186dbdad4.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Hebron Rd, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bd3768d5e6847b395e3b26f061154337 = L.circleMarker(
+                [31.7305056, 35.1894652],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_bd3768d5e6847b395e3b26f061154337.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Ha-Ganenet St, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_175633de804709075bb48ff5753e5151 = L.circleMarker(
+                [31.7311395, 35.1867748],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_175633de804709075bb48ff5753e5151.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Gilo, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9838e142321ff8507a0c9a93c65ecafa = L.circleMarker(
+                [31.7487681, 35.1696292],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_9838e142321ff8507a0c9a93c65ecafa.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>גבעת משואה, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c6f7e99e2c5a7cd0d59c1fac82adb327 = L.circleMarker(
+                [31.7487681, 35.1696292],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_c6f7e99e2c5a7cd0d59c1fac82adb327.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>גבעת משואה, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_543d608ee8130283320e5745e0a6ee40 = L.circleMarker(
+                [31.7944542, 35.223621],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_543d608ee8130283320e5745e0a6ee40.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Erets Hefets St, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_45ed3ca9beb68ab13b67dee8f4c2783f = L.circleMarker(
+                [31.7726954, 35.2209352],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_45ed3ca9beb68ab13b67dee8f4c2783f.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>קרן היסוד, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_29eeb6ad9ebc75b62308ee35a8595c84 = L.circleMarker(
+                [31.7633004, 35.21802],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_29eeb6ad9ebc75b62308ee35a8595c84.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>רחל אמנו, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f530ed097d3e443edd622728e1791ef9 = L.circleMarker(
+                [31.8184059, 35.196382],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_f530ed097d3e443edd622728e1791ef9.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>HaRav Wallenstein St, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5c94c14af8bc11b09056baff95a8404f = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_5c94c14af8bc11b09056baff95a8404f.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bdefb5146d2dcb890d75082ea0fc933e = L.circleMarker(
+                [31.744876, 35.216222],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_bdefb5146d2dcb890d75082ea0fc933e.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Hebron Rd, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d0c8af69e7e28a676367548744152904 = L.circleMarker(
+                [31.8184059, 35.196382],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_d0c8af69e7e28a676367548744152904.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>HaRav Wallenstein St, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4570d0c10b3e760457f15fb4b6053f0e = L.circleMarker(
+                [31.7311395, 35.1867748],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_4570d0c10b3e760457f15fb4b6053f0e.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Gilo, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d3dd93df08c708e5be4a4808382db55b = L.circleMarker(
+                [31.8214389, 35.1949062],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_d3dd93df08c708e5be4a4808382db55b.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Yitskhak Mirski St, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0085ccd5c25d54d40ee84c334ba46483 = L.circleMarker(
+                [31.7311395, 35.1867748],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_0085ccd5c25d54d40ee84c334ba46483.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Gilo, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eae146ed0b95f231f0528c7b4e687d91 = L.circleMarker(
+                [31.7514658, 35.1829753],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_eae146ed0b95f231f0528c7b4e687d91.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Malha, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8ac88a313c5b3a6102fb7bfc6745c276 = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_8ac88a313c5b3a6102fb7bfc6745c276.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_530f1380e4fac1da3e0f7062f76e1025 = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_530f1380e4fac1da3e0f7062f76e1025.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6140b563fdc2d5b0c9e4ce94ab8dc3a4 = L.circleMarker(
+                [31.752106, 35.190058],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_6140b563fdc2d5b0c9e4ce94ab8dc3a4.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>איצטדיון טדי, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f68653475868f7a2f6c8328b6d954635 = L.circleMarker(
+                [31.752106, 35.190058],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_f68653475868f7a2f6c8328b6d954635.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>איצטדיון טדי, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1750d0a89288922fa1db261fc327f2da = L.circleMarker(
+                [31.752106, 35.190058],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_1750d0a89288922fa1db261fc327f2da.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>איצטדיון טדי, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7982e2d39dd1172ed60946540d965f02 = L.circleMarker(
+                [31.752106, 35.190058],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_7982e2d39dd1172ed60946540d965f02.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>איצטדיון טדי, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_986df69bb63438fdc19562c4cd6df90d = L.circleMarker(
+                [31.8235678, 35.189092],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_986df69bb63438fdc19562c4cd6df90d.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Sderot Golda Me'ir, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a67d09869721a4a416dc846d79a9091c = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_a67d09869721a4a416dc846d79a9091c.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5f9a90ed6ee1c7297dc4f0484bd29686 = L.circleMarker(
+                [31.796209, 35.2192624],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_5f9a90ed6ee1c7297dc4f0484bd29686.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Shmuel HaNavi, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_07cfc0d8abd7dd0b784f9d79dc1d1c7b = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_07cfc0d8abd7dd0b784f9d79dc1d1c7b.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_95ef88c2c3571a3d4858d4a6ca411bb1 = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_95ef88c2c3571a3d4858d4a6ca411bb1.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_87e09f34a9c98de497d090bb36fe74d0 = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_87e09f34a9c98de497d090bb36fe74d0.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_db3663a636a41ba2c80271fa466e77dc = L.circleMarker(
+                [31.796209, 35.2192624],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_db3663a636a41ba2c80271fa466e77dc.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Shmuel HaNavi, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3e57f65aafb18c8bc505059e22f6ba15 = L.circleMarker(
+                [31.8184059, 35.196382],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_3e57f65aafb18c8bc505059e22f6ba15.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>HaRav Wallenstein St, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a04c47418225da26118886c75715563b = L.circleMarker(
+                [31.7641422, 35.1866879],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_a04c47418225da26118886c75715563b.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Bayit VeGan, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5f9664dab2c1748f3553e45e025214d5 = L.circleMarker(
+                [31.7418472, 35.1965817],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_5f9664dab2c1748f3553e45e025214d5.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Dov-Yosef St, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bdbdeb50ed0764998ba2a79918d8fe52 = L.circleMarker(
+                [31.7587, 35.215145],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_bdbdeb50ed0764998ba2a79918d8fe52.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Oranim Junction/Pierre Koenig, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fae59d3015e84d50a8779b92f1cb548c = L.circleMarker(
+                [31.7818002, 35.2167083],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_fae59d3015e84d50a8779b92f1cb548c.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>King George St, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_18c3c5d40487bcea73cb4c5cf44dda72 = L.circleMarker(
+                [31.7911185, 35.1931023],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_18c3c5d40487bcea73cb4c5cf44dda72.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Givat Shaul, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5557cdf786e74c81204fe21bc5e28a1f = L.circleMarker(
+                [31.7911185, 35.1931023],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_5557cdf786e74c81204fe21bc5e28a1f.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Givat Shaul, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_11715e720df52d920a2aecb005cc11ae = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_11715e720df52d920a2aecb005cc11ae.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9826ed8d33ba9b8b4e4b7df851b1a93d = L.circleMarker(
+                [31.796209, 35.2192624],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_9826ed8d33ba9b8b4e4b7df851b1a93d.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Shmuel HaNavi, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_373fe496daf5f21c1fb00c6b2e3d9768 = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_373fe496daf5f21c1fb00c6b2e3d9768.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c923f1ef721dcba93de41440ad21200b = L.circleMarker(
+                [31.7514658, 35.1829753],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_c923f1ef721dcba93de41440ad21200b.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Malha, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_93252099aec92e66a51df141b267e570 = L.circleMarker(
+                [31.739643, 35.181099],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_93252099aec92e66a51df141b267e570.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Gilo Terminus/HaMargalit, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_31d3457ec2f1e86e6f16298799bac06b = L.circleMarker(
+                [31.7944542, 35.223621],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_31d3457ec2f1e86e6f16298799bac06b.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Erets Hefets St, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ee59ae4b8c01d102ee64924f4187cff1 = L.circleMarker(
+                [31.7760585, 35.2272904],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_ee59ae4b8c01d102ee64924f4187cff1.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Jaffa St 226, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9c177fe243b064b18eb8822f9cedb94e = L.circleMarker(
+                [31.820307, 35.187729],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_9c177fe243b064b18eb8822f9cedb94e.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>רקאנטי/המשורר אצ''ג, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b714fd72681eee4d026fd941b72870f6 = L.circleMarker(
+                [31.7641422, 35.1866879],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_b714fd72681eee4d026fd941b72870f6.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Bayit VeGan, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d6975a6250db4073a283018d0555fda0 = L.circleMarker(
+                [31.7641422, 35.1866879],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_d6975a6250db4073a283018d0555fda0.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Bayit VeGan, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_068752447b55d4db2b1afaf63fbe83a9 = L.circleMarker(
+                [31.7641422, 35.1866879],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_068752447b55d4db2b1afaf63fbe83a9.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Bayit VeGan, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7fd7a05fc1940124ccac167c5ae20daf = L.circleMarker(
+                [31.774145, 35.233428],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_7fd7a05fc1940124ccac167c5ae20daf.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Ma'ale HaShalom St, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d7c7dc706800343c4e374c124f7cf10f = L.circleMarker(
+                [31.7571598, 35.1821928],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_d7c7dc706800343c4e374c124f7cf10f.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>גולומב, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_780f2ad5f5c1ed590f515c8ab5cd9694 = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_780f2ad5f5c1ed590f515c8ab5cd9694.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_48e0ebdb72fe7b3112ffacec330f0144 = L.circleMarker(
+                [31.796209, 35.2192624],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_48e0ebdb72fe7b3112ffacec330f0144.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Shmuel HaNavi, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_17b5f0a9b37a1c4efbda0e82fca47f3e = L.circleMarker(
+                [31.744876, 35.216222],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_17b5f0a9b37a1c4efbda0e82fca47f3e.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Hebron Rd, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_72dc35055cf8fb8bb9fa55cbc2b2c47c = L.circleMarker(
+                [31.809649, 35.204075],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_72dc35055cf8fb8bb9fa55cbc2b2c47c.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Ramot Junction/Golda, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dd31c22f3d56ac3bd4424961fcf7b134 = L.circleMarker(
+                [31.796209, 35.2192624],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_dd31c22f3d56ac3bd4424961fcf7b134.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Shmuel HaNavi, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f32588dc99710aa8b0959b8c7e497c43 = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_f32588dc99710aa8b0959b8c7e497c43.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f601ca34d6f15b0bac992c1374976912 = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_f601ca34d6f15b0bac992c1374976912.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c90df76de2fe744a52724f12d0678dd1 = L.circleMarker(
+                [31.7944542, 35.223621],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_c90df76de2fe744a52724f12d0678dd1.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Erets Hefets St, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ea2b6a15d471c232e0bc5747f595e74f = L.circleMarker(
+                [31.796209, 35.2192624],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_ea2b6a15d471c232e0bc5747f595e74f.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Shmuel HaNavi, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_162844839d312348446c984a4b1e9bd7 = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_162844839d312348446c984a4b1e9bd7.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e25c0c90143d7c42b3005edd7d1502c2 = L.circleMarker(
+                [31.7257259, 35.2212813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_e25c0c90143d7c42b3005edd7d1502c2.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Har Homa, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fce590582d025190780f89b7408b3333 = L.circleMarker(
+                [31.7944542, 35.223621],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_fce590582d025190780f89b7408b3333.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Erets Hefets St, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b37ba39ac990b20e52563a37e22d7bbb = L.circleMarker(
+                [31.800179, 35.2246813],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_b37ba39ac990b20e52563a37e22d7bbb.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Paran St, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f00414db3497f123b428fbd2a9257dc8 = L.circleMarker(
+                [31.7879211, 35.2104309],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_f00414db3497f123b428fbd2a9257dc8.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>HaTurim St, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_20356d88120e128c8acca512fef6c2e7 = L.circleMarker(
+                [31.744876, 35.216222],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_20356d88120e128c8acca512fef6c2e7.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>Hebron Rd, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8bcbe203e85c12ca9f72f77a90e15f28 = L.circleMarker(
+                [31.7590053, 35.2135654],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_8bcbe203e85c12ca9f72f77a90e15f28.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>רבן יוחנן בן זכאי, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_44eae0536828564ccaec5e5c034f455f = L.circleMarker(
+                [31.719327, 35.220711],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_44eae0536828564ccaec5e5c034f455f.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>חומת שמואל הר חומה, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dfa318f9d6cfd80b1e6b48dab5f0c46b = L.circleMarker(
+                [31.788654, 35.203665],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_dfa318f9d6cfd80b1e6b48dab5f0c46b.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>מרכזית ירושלים, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7b8ddd27db05561d2f19978c39347d9c = L.circleMarker(
+                [31.7496635, 35.2337721],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_7b8ddd27db05561d2f19978c39347d9c.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>ארמון הנציב, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_26ea48148bdf3b03905bb26ba18d460b = L.circleMarker(
+                [31.7496635, 35.2337721],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_26ea48148bdf3b03905bb26ba18d460b.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>ארמון הנציב, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3b78df7f9586d46f5d2e0f5b6b969e77 = L.circleMarker(
+                [31.7990027, 35.2239948],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_3b78df7f9586d46f5d2e0f5b6b969e77.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>לוי אשכול, ירושלים
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3a788d837a2e53fd56192c4fa47f29ad = L.circleMarker(
+                [31.719327, 35.220711],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_3a788d837a2e53fd56192c4fa47f29ad.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>חומת שמואל הר חומה, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4af491763e52f1cccc6bf81d900ae37e = L.circleMarker(
+                [31.719327, 35.220711],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_4af491763e52f1cccc6bf81d900ae37e.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>חומת שמואל הר חומה, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_864557004d5667128f2c00cc8b50600b = L.circleMarker(
+                [31.719327, 35.220711],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_864557004d5667128f2c00cc8b50600b.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>חומת שמואל הר חומה, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_25b060d3542fdfc5f8dd0dd81f27372b = L.circleMarker(
+                [31.786532, 35.208984],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_25b060d3542fdfc5f8dd0dd81f27372b.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>רחוב יפו, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4522fa0bef80b1d0958ed48134136ea2 = L.circleMarker(
+                [31.7726033, 35.2070325],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_4522fa0bef80b1d0958ed48134136ea2.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>עמק המצלבה, ירושלים
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_14bb1c3ab8bd88704553271dfb5f9c5f = L.circleMarker(
+                [31.719327, 35.220711],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_14bb1c3ab8bd88704553271dfb5f9c5f.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>חומת שמואל הר חומה, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3eb4f6fe87af2d64d1fec3e6a25c951c = L.circleMarker(
+                [31.7935801, 35.2216448],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_3eb4f6fe87af2d64d1fec3e6a25c951c.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>יחזקאל, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_03132258452eca3dba2315bb2bca4aef = L.circleMarker(
+                [31.719327, 35.220711],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_03132258452eca3dba2315bb2bca4aef.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>חומת שמואל הר חומה, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e0ef872c631fa1ddda050bf00ba43458 = L.circleMarker(
+                [31.7935801, 35.2216448],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_e0ef872c631fa1ddda050bf00ba43458.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>יחזקאל, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_19bc4ba88dfbe5d8eba53098d63867b1 = L.circleMarker(
+                [31.7948352, 35.220666],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_19bc4ba88dfbe5d8eba53098d63867b1.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>שמואל הנביא, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_770a41f5ef9f33ad2a0e671507c3d03a = L.circleMarker(
+                [31.787547, 35.202639],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_770a41f5ef9f33ad2a0e671507c3d03a.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>שדרות שז"ר, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d18b7b2fb0ccb4c8eebe0edcd904f2b0 = L.circleMarker(
+                [31.842212, 35.24206],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_d18b7b2fb0ccb4c8eebe0edcd904f2b0.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>נווה יעקב, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_93dffaa03bd18b944f621e16d3519ebc = L.circleMarker(
+                [31.7514658, 35.1829753],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_93dffaa03bd18b944f621e16d3519ebc.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>מלחה, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f9f269542ab471a1716612b44cfc5683 = L.circleMarker(
+                [31.7514658, 35.1829753],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_f9f269542ab471a1716612b44cfc5683.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>מלחה, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4f0594b73e839e2a3678018aa1dfd8df = L.circleMarker(
+                [31.7641422, 35.1866879],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_4f0594b73e839e2a3678018aa1dfd8df.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>בית וגן, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8e66489cdc85396c152e8befa5bdf3fb = L.circleMarker(
+                [31.8184059, 35.196382],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_8e66489cdc85396c152e8befa5bdf3fb.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>רמות פולין, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c10d664edad899488b7f5f9377e5ac0a = L.circleMarker(
+                [31.809649, 35.204075],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_c10d664edad899488b7f5f9377e5ac0a.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>צומת רמות/גולדה, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a587fc9a9946314d27b55328774bf50c = L.circleMarker(
+                [31.7311395, 35.1867748],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_a587fc9a9946314d27b55328774bf50c.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>גילה, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_24ea25c80eaba347f53e11de3924a344 = L.circleMarker(
+                [31.7723443, 35.2407798],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_24ea25c80eaba347f53e11de3924a344.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>מעלה הזיתים, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5a06ba5d8bbc62e1dd046052c121493a = L.circleMarker(
+                [31.7859056, 35.2258183],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_5a06ba5d8bbc62e1dd046052c121493a.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>שבטי ישראל, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ce88faef5d69cd685da38b940450e90a = L.circleMarker(
+                [31.7948352, 35.220666],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_ce88faef5d69cd685da38b940450e90a.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>שמואל הנביא, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4fa71f9a94fda72dc749111a1aef6272 = L.circleMarker(
+                [31.8210097, 35.1943714],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_4fa71f9a94fda72dc749111a1aef6272.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>יצחק מירסקי, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_114fe943a1679f08202052550b886c6d = L.circleMarker(
+                [31.7911185, 35.1931023],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_114fe943a1679f08202052550b886c6d.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>גבעת שאול, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8a9b5f143c2d5f351f36154aa8f04d55 = L.circleMarker(
+                [31.7911185, 35.1931023],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_8a9b5f143c2d5f351f36154aa8f04d55.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>גבעת שאול, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a6935b4e8521236a64ef395a3d99d9ac = L.circleMarker(
+                [31.800142, 35.212823],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_a6935b4e8521236a64ef395a3d99d9ac.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>מסוף הר חוצבים/המרפא, ירושלים
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_797fd58a3fed9d94695105f26f69d3be = L.circleMarker(
+                [31.7868769, 35.2095468],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_797fd58a3fed9d94695105f26f69d3be.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>יפו, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a1f6e1a62f53aa7c86dc3daa3341564a = L.circleMarker(
+                [31.7911185, 35.1931023],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_a1f6e1a62f53aa7c86dc3daa3341564a.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>גבעת שאול, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_00c54d9e693ba8f463cb942875852adb = L.circleMarker(
+                [31.7908378, 35.1981538],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_00c54d9e693ba8f463cb942875852adb.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>שערי ירושלים, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6753fb73afc795dff80e2f9ff5ca8c04 = L.circleMarker(
+                [31.7908378, 35.1981538],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+    
+            circle_marker_6753fb73afc795dff80e2f9ff5ca8c04.bindTooltip(
+                `<div>
+                     <b>אירוע 2025:</b><br>שערי ירושלים, Jerusalem, Israel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var map_965121a0be5eb367b7fd7ab6c4dcf355 = L.map(
+                "map_965121a0be5eb367b7fd7ab6c4dcf355",
+                {
+                    center: [31.778794781463414, 35.20607926],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d21dad9012d8cca3c31fda8935ddaf90 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d21dad9012d8cca3c31fda8935ddaf90.addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            var heat_map_f560e82ef31ea825863dae44fc07f521 = L.heatLayer(
+                [[31.7893744, 35.2187253], [31.7768739, 35.2129419], [31.7664626, 35.1944171], [31.814481, 35.229348], [31.814481, 35.229348], [31.814481, 35.229348], [31.7453717, 34.9812062], [31.77484, 35.2287222], [31.773916, 35.182803], [31.777022, 35.184293], [31.7873935, 35.1878023], [31.809649, 35.204075], [31.7685084, 35.2078509], [31.7785162, 35.2239116], [31.7811421, 35.2220012], [31.769652, 35.208248], [31.7768739, 35.2129419], [31.7470439, 35.2174977], [31.767793, 35.224509], [31.75516, 35.200201], [31.7919724, 35.2158999], [31.792942, 35.213441], [31.7911185, 35.1931023], [31.7729671, 35.2226329], [31.7921623, 35.2082576], [31.7921623, 35.2082576], [31.800636, 35.213932], [31.797063, 35.218335], [31.7934385, 35.2217935], [32.843272, 35.070481], [31.788846, 35.204267], [31.794348, 35.221187], [31.794075, 35.216208], [31.782673, 35.190505], [31.790711, 35.200059], [31.797433, 35.205739], [31.7704771, 35.2087964], [31.740964, 35.235249], [31.7933005, 35.2217285], [31.7933005, 35.2217285], [31.7933005, 35.2217285], [31.7908991, 35.2198387], [31.7904288, 35.219421], [31.8084582, 35.2402498], [31.8159457, 35.2396392], [31.8249989, 35.2386923], [31.7788472, 35.2257856], [31.7936058, 35.2160513], [31.7788472, 35.2257856], [31.796043, 35.208426], [31.7991603, 35.2080594], [31.787092, 35.198312], [31.766926, 35.183562], [31.777844, 35.20928], [31.7612217, 35.204329], [31.7609295, 35.1672375], [31.798423, 35.209575], [31.793682, 35.2158147], [31.7598081, 35.2238191], [31.7499412, 35.1806228], [31.749309, 35.180254], [31.7911185, 35.1931023], [31.768638, 35.223834], [31.8107643, 35.2352104], [31.7835722, 35.2214396], [31.7835722, 35.2214396], [31.7835722, 35.2214396], [31.798898, 35.2250353], [31.759507, 35.168806], [31.756102, 35.199188], [31.755318, 35.199146], [31.7682132, 35.2072871], [31.793541, 35.2220465], [31.7979894, 35.216761], [31.759293, 35.210953], [31.7577421, 35.2103959], [31.7132539, 34.9831864], [31.7612947, 35.2226222]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 15,
+  "blur": 15,
+}
+            );
+        
+    
+            heat_map_f560e82ef31ea825863dae44fc07f521.addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            var circle_marker_e5d963c325806ef650bc8b447f0443eb = L.circleMarker(
+                [31.7893744, 35.2187253],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_e5d963c325806ef650bc8b447f0443eb.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>יחזקאל 10, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eab252eaa4c3c50de2b98c5127cfff56 = L.circleMarker(
+                [31.7768739, 35.2129419],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_eab252eaa4c3c50de2b98c5127cfff56.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>קק''ל/אוסישקין, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8b23df3f5b86e523597d1da9b5301ee4 = L.circleMarker(
+                [31.7664626, 35.1944171],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_8b23df3f5b86e523597d1da9b5301ee4.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>שח"ל 39, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_677030236500ee0b2edfdba60eaec4e8 = L.circleMarker(
+                [31.814481, 35.229348],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_677030236500ee0b2edfdba60eaec4e8.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>ת. רק''ל שועפאט מרכז/דרך שועפאט, ירושלים
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f22a23fe3ef579405361191c82e36a50 = L.circleMarker(
+                [31.814481, 35.229348],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_f22a23fe3ef579405361191c82e36a50.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>ת. רק''ל שועפאט מרכז/דרך שועפאט, ירושלים
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7d12debe0e5188125bd0eb582a4411c3 = L.circleMarker(
+                [31.814481, 35.229348],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_7d12debe0e5188125bd0eb582a4411c3.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>ת. רק''ל שועפאט מרכז/דרך שועפאט, ירושלים
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f622802362dd46110e4484921d5c7585 = L.circleMarker(
+                [31.7453717, 34.9812062],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_f622802362dd46110e4484921d5c7585.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>שדרות בן גוריון 402, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2434a2a3bba82c527ba3b3fe0a5119b8 = L.circleMarker(
+                [31.77484, 35.2287222],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_2434a2a3bba82c527ba3b3fe0a5119b8.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>הפטריארכיה הארמנית 2d, ירושלים
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_53ef9d64e8bd87c78811d5688c865a1b = L.circleMarker(
+                [31.773916, 35.182803],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_53ef9d64e8bd87c78811d5688c865a1b.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>שדרות הרצל/הר הרצל, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_26d372e183a03f193c2141594a71d47e = L.circleMarker(
+                [31.777022, 35.184293],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_26d372e183a03f193c2141594a71d47e.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>יפה נוף/שדרות הרצל, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d70304d60a823b091181c02995797ca3 = L.circleMarker(
+                [31.7873935, 35.1878023],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_d70304d60a823b091181c02995797ca3.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>כנפי נשרים 7, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0c32c17ff0f8fe054212d2317dab0dc2 = L.circleMarker(
+                [31.809649, 35.204075],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_0c32c17ff0f8fe054212d2317dab0dc2.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>צומת רמות/גולדה, ירושלים
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_07767e478dc4c765662d12e5eb30cc3d = L.circleMarker(
+                [31.7685084, 35.2078509],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_07767e478dc4c765662d12e5eb30cc3d.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>טשרניחובסקי 13, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_051379611fd35188a3a85dbb2137a17d = L.circleMarker(
+                [31.7785162, 35.2239116],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_051379611fd35188a3a85dbb2137a17d.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>שלמה המלך 15, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7201460f441e7166b7e0384b37115632 = L.circleMarker(
+                [31.7811421, 35.2220012],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_7201460f441e7166b7e0384b37115632.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>חשין, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b0bb10736e7c56da19385813850af9e6 = L.circleMarker(
+                [31.769652, 35.208248],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_b0bb10736e7c56da19385813850af9e6.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>הרצוג/טשרניחובסקי, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c508ab9f499d6c84d5500e97f69c4036 = L.circleMarker(
+                [31.7768739, 35.2129419],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_c508ab9f499d6c84d5500e97f69c4036.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>קק''ל/אוסישקין, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2e46610dec787be856e6cccd29b7d7b7 = L.circleMarker(
+                [31.7470439, 35.2174977],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_2e46610dec787be856e6cccd29b7d7b7.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>דרך חברון 30, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5bddfd1ea5967b41f124a05b231baaf5 = L.circleMarker(
+                [31.767793, 35.224509],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_5bddfd1ea5967b41f124a05b231baaf5.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>החאן/דוד רמז, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_17cfdc8c7486b661fa7f084d32153d11 = L.circleMarker(
+                [31.75516, 35.200201],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_17cfdc8c7486b661fa7f084d32153d11.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>קנאי הגליל/יהודה הנשיא, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_24325db86365a0ad9bce00c671523342 = L.circleMarker(
+                [31.7919724, 35.2158999],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_24325db86365a0ad9bce00c671523342.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>צפניה 43, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6d9f032903e42b745881b1379882eb83 = L.circleMarker(
+                [31.792942, 35.213441],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_6d9f032903e42b745881b1379882eb83.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>ירמיהו/אלקנה, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_99b1aeb69023fbc5fbd35073fa1561e5 = L.circleMarker(
+                [31.7911185, 35.1931023],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_99b1aeb69023fbc5fbd35073fa1561e5.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>גבעת שאול 5, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_90f4821a86e073503cfd3cbf8b458d91 = L.circleMarker(
+                [31.7729671, 35.2226329],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_90f4821a86e073503cfd3cbf8b458d91.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>דוד המלך 14, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_da5ce2c26b13e79f74846f6faafc0d7b = L.circleMarker(
+                [31.7921623, 35.2082576],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_da5ce2c26b13e79f74846f6faafc0d7b.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>ירמיהו 13, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d9965da13ee0e095dcf0d3e0d78795be = L.circleMarker(
+                [31.7921623, 35.2082576],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_d9965da13ee0e095dcf0d3e0d78795be.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>ירמיהו 13, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1fe67d7c54c59fca8db6b7fb11cbe212 = L.circleMarker(
+                [31.800636, 35.213932],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_1fe67d7c54c59fca8db6b7fb11cbe212.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>הרטום/שדרות גולדה מאיר, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_31133d509738abde50f4662cf980711c = L.circleMarker(
+                [31.797063, 35.218335],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_31133d509738abde50f4662cf980711c.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>שמואל הנביא/גבעת משה, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e1f18bc84184011d73fc8206ca1e7f93 = L.circleMarker(
+                [31.7934385, 35.2217935],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_e1f18bc84184011d73fc8206ca1e7f93.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>יחזקאל 52, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9bf9046b82e88af81b327b9f5849c944 = L.circleMarker(
+                [32.843272, 35.070481],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_9bf9046b82e88af81b327b9f5849c944.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>ירושלים/צה''ל, קרית ים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f305e02343168fbdc68b6bc772f20821 = L.circleMarker(
+                [31.788846, 35.204267],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_f305e02343168fbdc68b6bc772f20821.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>ת. מרכזית ירושלים/יפו, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_038679634a06acc3e658d9ae6a85eb8d = L.circleMarker(
+                [31.794348, 35.221187],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_038679634a06acc3e658d9ae6a85eb8d.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>שמואל הנביא/פישל, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1efdf38d072583e692955bb3a0358983 = L.circleMarker(
+                [31.794075, 35.216208],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_1efdf38d072583e692955bb3a0358983.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>בר אילן/חכם שמואל ברוכים, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_595bdd44e9a8b2d0dbecb717391c8d61 = L.circleMarker(
+                [31.782673, 35.190505],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_595bdd44e9a8b2d0dbecb717391c8d61.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>תחנת רכבת קלה החלוץ/שד' הרצל, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_07486ebfb1393d4f09e303c7cb583259 = L.circleMarker(
+                [31.790711, 35.200059],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_07486ebfb1393d4f09e303c7cb583259.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>המ''ג/ירמיהו, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_92fb91dd4326061117b8a3e921c772e6 = L.circleMarker(
+                [31.797433, 35.205739],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_92fb91dd4326061117b8a3e921c772e6.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>סורוצקין/שנירר, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ad92323207ca996d01da77efa3425c19 = L.circleMarker(
+                [31.7704771, 35.2087964],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_ad92323207ca996d01da77efa3425c19.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>שד' הזז/הרצוג, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_751426556bcacef2c1a0989f0f670aaf = L.circleMarker(
+                [31.740964, 35.235249],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_751426556bcacef2c1a0989f0f670aaf.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>אלמדינה אלמנורה/ביר אלעקבה, ירושלים
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d2faafd91d3d80b293f47fdf6d622bdf = L.circleMarker(
+                [31.7933005, 35.2217285],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_d2faafd91d3d80b293f47fdf6d622bdf.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>יחזקאל 50, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c37d8fc8160aee48f7709cd1767c26f4 = L.circleMarker(
+                [31.7933005, 35.2217285],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_c37d8fc8160aee48f7709cd1767c26f4.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>יחזקאל 50, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3b1fb56879af1faca233328f6b25678b = L.circleMarker(
+                [31.7933005, 35.2217285],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_3b1fb56879af1faca233328f6b25678b.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>יחזקאל 50, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_737160ba3e7b1a8e55e17cd465f50246 = L.circleMarker(
+                [31.7908991, 35.2198387],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_737160ba3e7b1a8e55e17cd465f50246.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>ישא ברכה 44, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e0ae861342c1558a0d3175ea1af52d05 = L.circleMarker(
+                [31.7904288, 35.219421],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_e0ae861342c1558a0d3175ea1af52d05.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>יחזקאל 20, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aad00358be55acf2ca686fe6f2ed5401 = L.circleMarker(
+                [31.8084582, 35.2402498],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_aad00358be55acf2ca686fe6f2ed5401.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>שדרות משה דיין 105, ירושלים
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f2b706df4452b1528b39ea24cb6ebd43 = L.circleMarker(
+                [31.8159457, 35.2396392],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_f2b706df4452b1528b39ea24cb6ebd43.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>שדרות משה דיין 84, ירושלים
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fd3848b2683a077bb8479ef2e49551cf = L.circleMarker(
+                [31.8249989, 35.2386923],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_fd3848b2683a077bb8479ef2e49551cf.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>שדרות משה דיין 113, ירושלים
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b60f7762ca5430559da10d88ebcfa581 = L.circleMarker(
+                [31.7788472, 35.2257856],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_b60f7762ca5430559da10d88ebcfa581.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>417 35, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_df0eb6893c8a224fc79f3769f6fbcfec = L.circleMarker(
+                [31.7936058, 35.2160513],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_df0eb6893c8a224fc79f3769f6fbcfec.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>רחובות הבוכרים 47, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c0e27617661bce084e1f6e6725d011c2 = L.circleMarker(
+                [31.7788472, 35.2257856],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_c0e27617661bce084e1f6e6725d011c2.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>417 70, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_efb230843452df642029a5e3e15adbc0 = L.circleMarker(
+                [31.796043, 35.208426],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_efb230843452df642029a5e3e15adbc0.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>אוהל יהושע/קדושת אהרון, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_65868c89b72fd92631ce0a1888274462 = L.circleMarker(
+                [31.7991603, 35.2080594],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_65868c89b72fd92631ce0a1888274462.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>הרב סורוצקין 49, ירושלים, 9446523, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b632a2bb9a22cbe4fc2b82e5d8c15774 = L.circleMarker(
+                [31.787092, 35.198312],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_b632a2bb9a22cbe4fc2b82e5d8c15774.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>שדרות הרצל 114, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_343ae2b0b19bf7fc4cea070f8e961ea4 = L.circleMarker(
+                [31.766926, 35.183562],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_343ae2b0b19bf7fc4cea070f8e961ea4.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>הפסגה/תורה ועבודה, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_584e69d49cb112886c0f6f921026a46f = L.circleMarker(
+                [31.777844, 35.20928],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_584e69d49cb112886c0f6f921026a46f.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>בן צבי/רופין, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9535e4a14106e355ee63d57c7b105f70 = L.circleMarker(
+                [31.7612217, 35.204329],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_9535e4a14106e355ee63d57c7b105f70.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>ש''י עגנון/קצנלסון, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cbacbdad9f4c80b6517b13ef29934ca5 = L.circleMarker(
+                [31.7609295, 35.1672375],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_cbacbdad9f4c80b6517b13ef29934ca5.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>דרך כרמית 5, ירושלים, 9574576, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_325b5cbbcef7afe9675e5d83d20715a6 = L.circleMarker(
+                [31.798423, 35.209575],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_325b5cbbcef7afe9675e5d83d20715a6.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>זית רענן/תורת חסד, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_70f2de73be4580436404bcfde4b4ce04 = L.circleMarker(
+                [31.793682, 35.2158147],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_70f2de73be4580436404bcfde4b4ce04.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>בר אילן 41, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a78b70ac4f348a4b9dbbe4948aa32833 = L.circleMarker(
+                [31.7598081, 35.2238191],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_a78b70ac4f348a4b9dbbe4948aa32833.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>דרך חברון 126, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e22abd957bac7e271389a8587bbbc544 = L.circleMarker(
+                [31.7499412, 35.1806228],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_e22abd957bac7e271389a8587bbbc544.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>הדישון 1, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_173e819a80cb124e78e769c771ab1d7f = L.circleMarker(
+                [31.749309, 35.180254],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_173e819a80cb124e78e769c771ab1d7f.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>הדישון/האייל, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3a151ddcf99752129e7abc96c7d9f4ea = L.circleMarker(
+                [31.7911185, 35.1931023],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_3a151ddcf99752129e7abc96c7d9f4ea.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>גבעת שאול, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e68c59ba70e98c4111ef3434396ee479 = L.circleMarker(
+                [31.768638, 35.223834],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_e68c59ba70e98c4111ef3434396ee479.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>גן הפעמון/דרך בית לחם, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_89bf468d3ef5e61055c9793b06215179 = L.circleMarker(
+                [31.8107643, 35.2352104],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_89bf468d3ef5e61055c9793b06215179.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>Shuafat 1, Jerusalem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_db644214d836a3d6fee753c1dacebdfb = L.circleMarker(
+                [31.7835722, 35.2214396],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_db644214d836a3d6fee753c1dacebdfb.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>הנביאים 37, ירושלים, 9101001, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_30bd1d505fc5b29182fb1bbb53ca6d0e = L.circleMarker(
+                [31.7835722, 35.2214396],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_30bd1d505fc5b29182fb1bbb53ca6d0e.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>הנביאים 37, ירושלים, 9101001, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7588ea91c6ecedf4f1f4b511b801ed20 = L.circleMarker(
+                [31.7835722, 35.2214396],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_7588ea91c6ecedf4f1f4b511b801ed20.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>הנביאים 37, ירושלים, 9101001, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7807253d97cffeb7f6493026d1c0cf8b = L.circleMarker(
+                [31.798898, 35.2250353],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_7807253d97cffeb7f6493026d1c0cf8b.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>קרל נטר 126, ירושלים
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b6f2d072e8cccd7f493f07e4e433a305 = L.circleMarker(
+                [31.759507, 35.168806],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_b6f2d072e8cccd7f493f07e4e433a305.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>מקסיקו/סולד, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_054f5d7867dd91d4163db65d59c49922 = L.circleMarker(
+                [31.756102, 35.199188],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_054f5d7867dd91d4163db65d59c49922.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>צומת פת/יהודה הנשיא, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bd7a5f3f41a01946b45fe945adea9bf6 = L.circleMarker(
+                [31.755318, 35.199146],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_bd7a5f3f41a01946b45fe945adea9bf6.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>פת/יהודה הנשיא, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f96d48abaee04b9eea1b75b335521feb = L.circleMarker(
+                [31.7682132, 35.2072871],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_f96d48abaee04b9eea1b75b335521feb.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>טשרניחובסקי 15, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_caa21230c2ba6539d7ecd315718006d2 = L.circleMarker(
+                [31.793541, 35.2220465],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_caa21230c2ba6539d7ecd315718006d2.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>שמואל הנביא 90, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_80871968c5d719ca27c378d34140fbc9 = L.circleMarker(
+                [31.7979894, 35.216761],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_80871968c5d719ca27c378d34140fbc9.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>גבעת משה 4, ירושלים, 9531140, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_975325df4875020ca52be04279a26ab2 = L.circleMarker(
+                [31.759293, 35.210953],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_975325df4875020ca52be04279a26ab2.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>בן זכאי/בן גמלא, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eb721cb92d1e13f77da5db0344e1dc9d = L.circleMarker(
+                [31.7577421, 35.2103959],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_eb721cb92d1e13f77da5db0344e1dc9d.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>יוסי בן יועזר 10, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_224724b54327b172bff271917da508f3 = L.circleMarker(
+                [31.7132539, 34.9831864],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_224724b54327b172bff271917da508f3.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>שדרות שז"ר 6, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6de2a59db477c7372251dedab9dcc346 = L.circleMarker(
+                [31.7612947, 35.2226222],
+                {"bubblingMouseEvents": true, "color": "transparent", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "transparent", "fillOpacity": 0, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_965121a0be5eb367b7fd7ab6c4dcf355);
+        
+    
+            circle_marker_6de2a59db477c7372251dedab9dcc346.bindTooltip(
+                `<div>
+                     <b>פיילוט:</b><br>בית לחם 48, ירושלים, ישראל
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            map_7eab1774bc35a71fb50117feb306b7d9.sync(map_965121a0be5eb367b7fd7ab6c4dcf355);
+            map_965121a0be5eb367b7fd7ab6c4dcf355.sync(map_7eab1774bc35a71fb50117feb306b7d9);
+        
+</script>
+</html>
